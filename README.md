@@ -1,8 +1,8 @@
 # The Silicon Organoid
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty%20entry-6d28d9)](https://make.fun/bounty/best-point-and-click-game-20261206-2000)
-[![competition](https://img.shields.io/badge/competition-best%20point--and--click%20game-0ea5e9)](https://make.fun/bounty/best-point-and-click-game-20261206-2000)
-[![play](https://img.shields.io/badge/play-static%20files%2C%20offline-22c55e)](https://make.fun/bounty/best-point-and-click-game-20261206-2000)
+[![make.fun · best-point-and-click-game-20261206-2000](https://make.fun/badge/best-point-and-click-game-20261206-2000.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/ramzzzz1/silicon-organoid/rank.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/ramzzzz1/silicon-organoid/reward.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
 
 A point-and-click adventure played from **inside a living computer**. You are the Probe —
 a palm-sized silver robot the World-Engine's immune system has misfiled as a corrupted
